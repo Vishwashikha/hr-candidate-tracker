@@ -2,6 +2,9 @@
 
 A Microsoft Excel recruitment tracker built to manage job applicants, streamline follow-up schedules, and monitor hiring progress in real time.
 
+## Live Preview & Access
+- **Download Excel File:** Click on `HR_Candidate_Tracker.xlsx` above and select **View raw** (or the download icon) to open the full workbook locally in Microsoft Excel.
+  
 ## Project Overview
 This spreadsheet simulates a real-world HR recruitment workflow using structured data entry, automated formulas, conditional formatting, and a visual summary dashboard.
 
@@ -18,11 +21,6 @@ This spreadsheet simulates a real-world HR recruitment workflow using structured
    - Includes a dynamic **Column Chart** visualizing candidates across each recruitment stage.
 
 ## Tools & Excel Features Used
-- **Tool:** Microsoft Excel (`.xlsx`)
+- **Tool:** Microsoft Excel (`.xlsx`) / Google Sheets
 - **Formulas:** `COUNTIF`, `COUNTIFS`, `SUM`, `IF`, `TODAY()`
 - **Features:** Data Validation (Dropdown Lists), Conditional Formatting, AutoFilter, Freeze Panes, Charts
-
-## How to Use
-1. Download `HR_Candidate_Tracker.xlsx` from this repository.
-2. Open it in Microsoft Excel (or Google Sheets).
-3. Update candidate statuses using the dropdown menu in Column F or add new rows—the **Dashboard** metrics and chart update automatically.
